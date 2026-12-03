@@ -1,28 +1,28 @@
 class Compara < Formula
   desc "Compare two tables (CSV, NDJSON, Parquet) on a composite key: counts, per-column statistics and a self-contained HTML report."
   homepage "https://andrey-usa.github.io/compara/"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/andrey-usa/compara/releases/download/v0.9.0/compara-x86_64-apple-darwin.tar.gz"
-      sha256 "072d817f8e828e52c829da8dfc755e928bc68f79e04b9dea4ccac9cf8bf609aa"
+      url "https://github.com/andrey-usa/compara/releases/download/v0.9.1/compara-x86_64-apple-darwin.tar.gz"
+      sha256 "e97ae4b4054e444265415deaf541f1193a3716ec0fb58bf64b5be76874415850"
     end
     on_arm do
-      url "https://github.com/andrey-usa/compara/releases/download/v0.9.0/compara-aarch64-apple-darwin.tar.gz"
-      sha256 "bae42b1cd0d6c2f4aade0fc7cd212ecb572ef38d65d26638c2f26cf027bf6c70"
+      url "https://github.com/andrey-usa/compara/releases/download/v0.9.1/compara-aarch64-apple-darwin.tar.gz"
+      sha256 "195c698648e6fc9ed0bd2fd82158ab7ce5b892e5b6dbf6ebeade82f4178f8ced"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/andrey-usa/compara/releases/download/v0.9.0/compara-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "36dc1fcc5b4e15ee8cc3dca70ba29c1e64e4560f90d1ae29633f7d826f6c2c30"
+      url "https://github.com/andrey-usa/compara/releases/download/v0.9.1/compara-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "57b2b39f23cdec1b54f800221b74eccae949831251bfa7634252ee71a59615bd"
     end
     on_arm do
-      url "https://github.com/andrey-usa/compara/releases/download/v0.9.0/compara-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2e9a5e16a7fe73b3e5cbdd89af497ba6b305d61e4de0cbb5bfccef068f84fd23"
+      url "https://github.com/andrey-usa/compara/releases/download/v0.9.1/compara-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "08ebf8ed8a8a01636da862bf4d775d26b5b45a8a34534d0d314d239be76c80bf"
     end
   end
 
