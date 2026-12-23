@@ -1,28 +1,28 @@
 class Navigera < Formula
-  desc "Drive headless Chrome and Electron apps from the shell, one command per step: a native Rust CDP CLI for AI agents (accessibility-tree refs, sessions, tabs, iframes, dialogs) plus a JSON-lines serve mode."
+  desc "Drive Chrome and Electron apps from the command line: open pages, click, fill in forms and call APIs, one short command per step. For AI agents, scripts and people."
   homepage "https://andrey-usa.github.io/navigera/"
-  version "0.20.0"
+  version "0.21.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/andrey-usa/navigera/releases/download/v0.20.0/navigera-x86_64-apple-darwin.tar.gz"
-      sha256 "17eebbb2ef47284d1ebf3c726fb53adeeaf3335da93ccb07ed37627cde3676dd"
+      url "https://github.com/andrey-usa/navigera/releases/download/v0.21.0/navigera-x86_64-apple-darwin.tar.gz"
+      sha256 "45d3e221f3650e61f6f460ef6bc7893ad61827b311dd2be35a993175d280f975"
     end
     on_arm do
-      url "https://github.com/andrey-usa/navigera/releases/download/v0.20.0/navigera-aarch64-apple-darwin.tar.gz"
-      sha256 "94ad4e2cda5f07fbe58f23870580412752d0ec688d4875fa5429b8b9eb9d8f12"
+      url "https://github.com/andrey-usa/navigera/releases/download/v0.21.0/navigera-aarch64-apple-darwin.tar.gz"
+      sha256 "235723564a6b41f594be98f30a77430092f4fe3d0f7e6d105338d1c49eb54733"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/andrey-usa/navigera/releases/download/v0.20.0/navigera-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cc2906dcd5c702169fbe9cc29b58e61d0092c84cbbc6f142e91ef6cd44e4eba7"
+      url "https://github.com/andrey-usa/navigera/releases/download/v0.21.0/navigera-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "baa3dc1987153865002c0e4eed8af4afc823b24cbdddf59da59bbb34f2eb1fbd"
     end
     on_arm do
-      url "https://github.com/andrey-usa/navigera/releases/download/v0.20.0/navigera-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "81db24f018338eb25275c4ad08fda474eda99f33ae696818ae6f8834ff534365"
+      url "https://github.com/andrey-usa/navigera/releases/download/v0.21.0/navigera-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "39ed974736ff66cfad6b481cfa9cf0573a8809228c41705f00b7d1cfce29f2f0"
     end
   end
 
