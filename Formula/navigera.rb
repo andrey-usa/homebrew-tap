@@ -1,28 +1,28 @@
 class Navigera < Formula
   desc "Drive Chrome and Electron apps from the command line: open pages, click, fill in forms and call APIs, one short command per step. For AI agents, scripts and people."
   homepage "https://navigera.dev/"
-  version "0.23.1"
+  version "0.23.2"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/andrey-usa/navigera/releases/download/v0.23.1/navigera-x86_64-apple-darwin.tar.gz"
-      sha256 "7e1f8d04c4c21a9f6bca1b48acd538d6d56ebc70bb7b73aea36ff3416bfc11d0"
+      url "https://github.com/andrey-usa/navigera/releases/download/v0.23.2/navigera-x86_64-apple-darwin.tar.gz"
+      sha256 "392c89dd1a8d4108583deeccc070e9140d9a727c2566e32b216751c29ec96530"
     end
     on_arm do
-      url "https://github.com/andrey-usa/navigera/releases/download/v0.23.1/navigera-aarch64-apple-darwin.tar.gz"
-      sha256 "e701d5d815ef48dcfeca7495a54e33a6a2cc1d1631f7c979b2587d9dfc6f029a"
+      url "https://github.com/andrey-usa/navigera/releases/download/v0.23.2/navigera-aarch64-apple-darwin.tar.gz"
+      sha256 "b762425ec7bb3c5d7d5c3608ad93581efc15b7df9a18a6aae419d3b9e4be378a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/andrey-usa/navigera/releases/download/v0.23.1/navigera-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1d1e48909607d931a66cba5dec4fbb6f6e33fef5496f75361647f304b1bfe9ca"
+      url "https://github.com/andrey-usa/navigera/releases/download/v0.23.2/navigera-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0f7d9c83529945c74a0a8702307a5dcb81b3af17eb7a05ebef1ee4c6c0e8979d"
     end
     on_arm do
-      url "https://github.com/andrey-usa/navigera/releases/download/v0.23.1/navigera-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d0ff9ca858bc57e4302e8dcc7876c5e4c93e03fc7d4afb29d307676113d44c4b"
+      url "https://github.com/andrey-usa/navigera/releases/download/v0.23.2/navigera-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "38e40d9d577e3a4ecf219e585e6b9dd98a912895640a2fd55a25541ca2361a07"
     end
   end
 
