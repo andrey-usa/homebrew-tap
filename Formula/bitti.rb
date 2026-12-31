@@ -1,28 +1,28 @@
 class Bitti < Formula
   desc "Plain-text web tests that run on real Chrome through navigera: one native binary, no Node."
   homepage "https://andrey-usa.github.io/bitti/"
-  version "0.10.1"
+  version "0.10.2"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/andrey-usa/bitti/releases/download/v0.10.1/bitti-x86_64-apple-darwin.tar.gz"
-      sha256 "16423ac1333c380f0ac4e0a66d9234c9d4c7a2e1146c31e897a20404c83c6253"
+      url "https://github.com/andrey-usa/bitti/releases/download/v0.10.2/bitti-x86_64-apple-darwin.tar.gz"
+      sha256 "67abca75620439ee321f4770a4a27d69430f0512e8086ee46a240eb9fd5cfbec"
     end
     on_arm do
-      url "https://github.com/andrey-usa/bitti/releases/download/v0.10.1/bitti-aarch64-apple-darwin.tar.gz"
-      sha256 "3e0889b2592d07375a1021dee77f82a10b67bf6119f6ef3715ec7bb44dade6c3"
+      url "https://github.com/andrey-usa/bitti/releases/download/v0.10.2/bitti-aarch64-apple-darwin.tar.gz"
+      sha256 "4719b9e87ecc28b352a885aa35f08209c6ab81c4d6fe5d0f46679fda2044f8fd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/andrey-usa/bitti/releases/download/v0.10.1/bitti-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "11e7fd594491fca79f97939db0da03b9c7a02ea054720b2ba2bee46ccd3d4deb"
+      url "https://github.com/andrey-usa/bitti/releases/download/v0.10.2/bitti-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "08239bc86ba75b67f9adf4da37639c5bde990325a0d5d9281e1118ff9463f57c"
     end
     on_arm do
-      url "https://github.com/andrey-usa/bitti/releases/download/v0.10.1/bitti-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e6f66e707a97eb53ab75c33857c40d526e57a003543fb95af63a2aaf6a98b83a"
+      url "https://github.com/andrey-usa/bitti/releases/download/v0.10.2/bitti-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cb9d53e710c85d772dcacc1947b698e5c9ff1662965c5bf552144653e6a8024d"
     end
   end
 
